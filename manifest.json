@@ -1,5 +1,5 @@
 {
- "version": 4,
+ "version": 5,
  "news": "# Shaiya Ötüken'e hoş geldin!\n~ Episode 6 · Maksimum seviye 60\n\n- Adil yönetim: herkes eşit şartlarda oynar, kurallar herkese aynı uygulanır.\n- 15, 30 ve 60 seviye PvP: her seviyede kendi rakibinle savaş.\n- Kolay farm sistemi: harcadığın emeğin karşılığını hızla al.\n- Boss doğuş ve ölüm duyuruları, Dios'un ikinci aşaması ve daha fazlası.\n\nGörüşmek üzere, iyi oyunlar!\n~ [ADM]Kultigin",
  "site": "https://shaiyaotuken.org",
  "patches": [
@@ -20,6 +20,12 @@
    "url": "https://github.com/Kultiginmmorpg/shaiya-otuken-dosyalar/releases/download/yamalar/yama_4.zip",
    "size": 2462912,
    "sha256": "3072d129343d498f74140a5e95312a3c49a82d3cfab74530c30d7d782e57d23f"
+  },
+  {
+   "version": 5,
+   "url": "https://github.com/Kultiginmmorpg/shaiya-otuken-dosyalar/releases/download/yamalar/yama_5.zip",
+   "size": 4045686,
+   "sha256": "a89d220425cd595b1eb80acaab735697ab6bfdfa13ab39cc89acdefb165357b1"
   }
  ],
  "news_en": "# Welcome to Shaiya Ötüken!\n~ Episode 6 · Max level 60\n\n- Fair administration: everyone plays on equal terms, rules apply to all.\n- Level 15, 30 and 60 PvP: fight rivals at your own level.\n- Easy farming system: get rewarded quickly for your effort.\n- Boss spawn and death notices, Dios second phase and more.\n\nSee you in game, have fun!\n~ [ADM]Kultigin"
