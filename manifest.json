@@ -1,158 +1,164 @@
 {
-  "version": 26,
-  "news": "# Shaiya Ötüken'e hoş geldin!\n~ Episode 6 · Maksimum seviye 60\n\n- Adil yönetim: herkes eşit şartlarda oynar, kurallar herkese aynı uygulanır.\n- 15, 30 ve 60 seviye PvP: her seviyede kendi rakibinle savaş.\n- Kolay farm sistemi: harcadığın emeğin karşılığını hızla al.\n- Boss doğuş ve ölüm duyuruları, Dios'un ikinci aşaması ve daha fazlası.\n\nGörüşmek üzere, iyi oyunlar!\n~ [ADM]Kultigin",
-  "site": "https://shaiyaotuken.org",
-  "patches": [
-    {
-      "version": 2,
-      "url": "https://github.com/Kultiginmmorpg/shaiya-otuken-dosyalar/releases/download/yamalar/yama_2.zip",
-      "size": 821,
-      "sha256": "87b2d5954fdf0d7da7a71b7bc59477bc2807b6015578ce435a38bb5b86521da4"
-    },
-    {
-      "version": 3,
-      "url": "https://github.com/Kultiginmmorpg/shaiya-otuken-dosyalar/releases/download/yamalar/yama_3.zip",
-      "size": 800,
-      "sha256": "98a7ea7376c59e0cf4c6a627a2873bd65b29161cbb3cf294414f53b8bed94405"
-    },
-    {
-      "version": 4,
-      "url": "https://github.com/Kultiginmmorpg/shaiya-otuken-dosyalar/releases/download/yamalar/yama_4.zip",
-      "size": 2462912,
-      "sha256": "3072d129343d498f74140a5e95312a3c49a82d3cfab74530c30d7d782e57d23f"
-    },
-    {
-      "version": 5,
-      "url": "https://github.com/Kultiginmmorpg/shaiya-otuken-dosyalar/releases/download/yamalar/yama_5.zip",
-      "size": 4045686,
-      "sha256": "a89d220425cd595b1eb80acaab735697ab6bfdfa13ab39cc89acdefb165357b1"
-    },
-    {
-      "version": 6,
-      "url": "https://github.com/Kultiginmmorpg/shaiya-otuken-dosyalar/releases/download/yamalar/yama_6.zip",
-      "size": 2300521,
-      "sha256": "59c6b4d77e00b995caeb6e182739a449e9e42eb941659745cfa9dc6526e8d306"
-    },
-    {
-      "version": 7,
-      "url": "https://github.com/Kultiginmmorpg/shaiya-otuken-dosyalar/releases/download/yamalar/yama_7.zip",
-      "size": 892665,
-      "sha256": "775608ccd45dc3f329ff3b92b99df00f2f0bba686c74c8034c8af84676baebe6"
-    },
-    {
-      "version": 8,
-      "url": "https://github.com/Kultiginmmorpg/shaiya-otuken-dosyalar/releases/download/yamalar/yama_8.zip",
-      "size": 530384,
-      "sha256": "fbbdb51d4fa387d3e53be494a102782438abd0c5b4822f0763ec180290cd1ad1"
-    },
-    {
-      "version": 9,
-      "url": "https://github.com/Kultiginmmorpg/shaiya-otuken-dosyalar/releases/download/yamalar/yama_9.zip",
-      "size": 862045,
-      "sha256": "edd92e56b1e5d9be23df537e8f4a02cdb56764f71032ede730b8dbc8eda9a427"
-    },
-    {
-      "version": 10,
-      "url": "https://github.com/Kultiginmmorpg/shaiya-otuken-dosyalar/releases/download/yamalar/yama_10.zip",
-      "size": 471600,
-      "sha256": "8fc7d110e063a5d5311018cbbf978a4df8398244f4bdf3091d51719512d1ce37"
-    },
-    {
-      "version": 11,
-      "url": "https://github.com/Kultiginmmorpg/shaiya-otuken-dosyalar/releases/download/yamalar/yama_11.zip",
-      "size": 471600,
-      "sha256": "2eb9b3b7dcad403c71391bd31e8bb2e6472ebf5edb25df502efad91dfc436df9"
-    },
-    {
-      "version": 12,
-      "url": "https://github.com/Kultiginmmorpg/shaiya-otuken-dosyalar/releases/download/yamalar/yama_12.zip",
-      "size": 471600,
-      "sha256": "7b6b2d1f533467a8aa6e18ef9e44d4d2d7f488230ab600382b10f838721138a9"
-    },
-    {
-      "version": 13,
-      "url": "https://github.com/Kultiginmmorpg/shaiya-otuken-dosyalar/releases/download/yamalar/yama_13.zip",
-      "size": 2432308,
-      "sha256": "13d65e821f1013a9ae3c9546d77fe222c0b01cab7c29615eebd8a7c305bb14d3"
-    },
-    {
-      "version": 14,
-      "url": "https://github.com/Kultiginmmorpg/shaiya-otuken-dosyalar/releases/download/yamalar/yama_14.zip",
-      "size": 1858880,
-      "sha256": "48b269182aec59446c09b77741eec49f806225c414b6575700a1f42b2c21c6da"
-    },
-    {
-      "version": 15,
-      "url": "https://github.com/Kultiginmmorpg/shaiya-otuken-dosyalar/releases/download/yamalar/yama_15.zip",
-      "size": 298094,
-      "sha256": "d23278c634b43b1e34c319eabe82a81c4cfbd42d610deaa88529b78d59d51550"
-    },
-    {
-      "version": 16,
-      "url": "https://github.com/Kultiginmmorpg/shaiya-otuken-dosyalar/releases/download/yamalar/yama_16.zip",
-      "size": 318302,
-      "sha256": "ddf88e34d321630f2fc85c4aefe09f2e6d5f45390a859e8632a61ef871f36f3b"
-    },
-    {
-      "version": 17,
-      "url": "https://github.com/Kultiginmmorpg/shaiya-otuken-dosyalar/releases/download/yamalar/yama_17.zip",
-      "size": 2432572,
-      "sha256": "8938c59fab80b5a6a2d8c935878641faee6912709994e3c220ddac1910bcd27c"
-    },
-    {
-      "version": 18,
-      "url": "https://github.com/Kultiginmmorpg/shaiya-otuken-dosyalar/releases/download/yamalar/yama_18.zip",
-      "size": 2432550,
-      "sha256": "e62c50a84fe6d7039d789d2e3bc2861f2b821d85febefa5c1ef2f0dd5680f90c"
-    },
-    {
-      "version": 19,
-      "url": "https://github.com/Kultiginmmorpg/shaiya-otuken-dosyalar/releases/download/yamalar/yama_19.zip",
-      "size": 3572034,
-      "sha256": "1a1445bb3c479f8f25d74ece2c92a8da5805e6e1f4c52bfdad7fdc9129464fd5"
-    },
-    {
-      "version": 20,
-      "url": "https://github.com/Kultiginmmorpg/shaiya-otuken-dosyalar/releases/download/yamalar/yama_20.zip",
-      "size": 3603111,
-      "sha256": "0cf2da36d5ed887d0da4512d2db466ce577f3095fa2a05c21ff638ce0ca59b29"
-    },
-    {
-      "version": 21,
-      "url": "https://github.com/Kultiginmmorpg/shaiya-otuken-dosyalar/releases/download/yamalar/yama_21.zip",
-      "size": 5581370,
-      "sha256": "2472dd4fe72358ad6551ec8bb43c8b7fb25b5770a989234a8fdde50c163be9a0"
-    },
-    {
-      "version": 22,
-      "url": "https://raw.githubusercontent.com/Kultiginmmorpg/shaiya-otuken-dosyalar/main/yamalar/yama_22.zip",
-      "size": 2447576,
-      "sha256": "eb8e890f6bf5b2b3c5ab7847a21e49e8b6eab49a2f4607e43a8488ce5639e8c5"
-    },
-    {
-      "version": 23,
-      "url": "https://github.com/Kultiginmmorpg/shaiya-otuken-dosyalar/releases/download/yamalar/yama_23.zip",
-      "size": 6261107,
-      "sha256": "dd766069cb07ba909effb03c61c3ca24a24097e45e095c538ce8582e5833c0c5"
-    },
-    {
-      "version": 24,
-      "url": "https://github.com/Kultiginmmorpg/shaiya-otuken-dosyalar/releases/download/yamalar/yama_24.zip",
-      "size": 19794760,
-      "sha256": "e0e69b3f79cfd4b7eb4c7fd29fcf60761451be884480e332fc50b34cac46a7db"
-    },
-    {
-      "version": 25,
-      "url": "https://github.com/Kultiginmmorpg/shaiya-otuken-dosyalar/releases/download/yamalar/yama_25.zip",
-      "size": 4098163,
-      "sha256": "9ff4d313abab97254c658389814771651fb351ad9dcec6991076ce628d730ec0"
-    },
-    {
-      "version": 26,
-      "url": "https://github.com/Kultiginmmorpg/shaiya-otuken-dosyalar/releases/download/yamalar/yama_26.zip",
-      "size": 441770,
-      "sha256": "6b37ad9515902cb1ef84d3fbc21b827f43683569079cb179dc6ee86bed92ac16"
-    }
-  ],
-  "news_en": "# Welcome to Shaiya Ötüken!\n~ Episode 6 · Max level 60\n\n- Fair administration: everyone plays on equal terms, rules apply to all.\n- Level 15, 30 and 60 PvP: fight rivals at your own level.\n- Easy farming system: get rewarded quickly for your effort.\n- Boss spawn and death notices, Dios second phase and more.\n\nSee you in game, have fun!\n~ [ADM]Kultigin"
+ "version": 27,
+ "news": "# Shaiya Ötüken'e hoş geldin!\n~ Episode 6 · Maksimum seviye 60\n\n- Adil yönetim: herkes eşit şartlarda oynar, kurallar herkese aynı uygulanır.\n- 15, 30 ve 60 seviye PvP: her seviyede kendi rakibinle savaş.\n- Kolay farm sistemi: harcadığın emeğin karşılığını hızla al.\n- Boss doğuş ve ölüm duyuruları, Dios'un ikinci aşaması ve daha fazlası.\n\nGörüşmek üzere, iyi oyunlar!\n~ [ADM]Kultigin",
+ "site": "https://shaiyaotuken.org",
+ "patches": [
+  {
+   "version": 2,
+   "url": "https://github.com/Kultiginmmorpg/shaiya-otuken-dosyalar/releases/download/yamalar/yama_2.zip",
+   "size": 821,
+   "sha256": "87b2d5954fdf0d7da7a71b7bc59477bc2807b6015578ce435a38bb5b86521da4"
+  },
+  {
+   "version": 3,
+   "url": "https://github.com/Kultiginmmorpg/shaiya-otuken-dosyalar/releases/download/yamalar/yama_3.zip",
+   "size": 800,
+   "sha256": "98a7ea7376c59e0cf4c6a627a2873bd65b29161cbb3cf294414f53b8bed94405"
+  },
+  {
+   "version": 4,
+   "url": "https://github.com/Kultiginmmorpg/shaiya-otuken-dosyalar/releases/download/yamalar/yama_4.zip",
+   "size": 2462912,
+   "sha256": "3072d129343d498f74140a5e95312a3c49a82d3cfab74530c30d7d782e57d23f"
+  },
+  {
+   "version": 5,
+   "url": "https://github.com/Kultiginmmorpg/shaiya-otuken-dosyalar/releases/download/yamalar/yama_5.zip",
+   "size": 4045686,
+   "sha256": "a89d220425cd595b1eb80acaab735697ab6bfdfa13ab39cc89acdefb165357b1"
+  },
+  {
+   "version": 6,
+   "url": "https://github.com/Kultiginmmorpg/shaiya-otuken-dosyalar/releases/download/yamalar/yama_6.zip",
+   "size": 2300521,
+   "sha256": "59c6b4d77e00b995caeb6e182739a449e9e42eb941659745cfa9dc6526e8d306"
+  },
+  {
+   "version": 7,
+   "url": "https://github.com/Kultiginmmorpg/shaiya-otuken-dosyalar/releases/download/yamalar/yama_7.zip",
+   "size": 892665,
+   "sha256": "775608ccd45dc3f329ff3b92b99df00f2f0bba686c74c8034c8af84676baebe6"
+  },
+  {
+   "version": 8,
+   "url": "https://github.com/Kultiginmmorpg/shaiya-otuken-dosyalar/releases/download/yamalar/yama_8.zip",
+   "size": 530384,
+   "sha256": "fbbdb51d4fa387d3e53be494a102782438abd0c5b4822f0763ec180290cd1ad1"
+  },
+  {
+   "version": 9,
+   "url": "https://github.com/Kultiginmmorpg/shaiya-otuken-dosyalar/releases/download/yamalar/yama_9.zip",
+   "size": 862045,
+   "sha256": "edd92e56b1e5d9be23df537e8f4a02cdb56764f71032ede730b8dbc8eda9a427"
+  },
+  {
+   "version": 10,
+   "url": "https://github.com/Kultiginmmorpg/shaiya-otuken-dosyalar/releases/download/yamalar/yama_10.zip",
+   "size": 471600,
+   "sha256": "8fc7d110e063a5d5311018cbbf978a4df8398244f4bdf3091d51719512d1ce37"
+  },
+  {
+   "version": 11,
+   "url": "https://github.com/Kultiginmmorpg/shaiya-otuken-dosyalar/releases/download/yamalar/yama_11.zip",
+   "size": 471600,
+   "sha256": "2eb9b3b7dcad403c71391bd31e8bb2e6472ebf5edb25df502efad91dfc436df9"
+  },
+  {
+   "version": 12,
+   "url": "https://github.com/Kultiginmmorpg/shaiya-otuken-dosyalar/releases/download/yamalar/yama_12.zip",
+   "size": 471600,
+   "sha256": "7b6b2d1f533467a8aa6e18ef9e44d4d2d7f488230ab600382b10f838721138a9"
+  },
+  {
+   "version": 13,
+   "url": "https://github.com/Kultiginmmorpg/shaiya-otuken-dosyalar/releases/download/yamalar/yama_13.zip",
+   "size": 2432308,
+   "sha256": "13d65e821f1013a9ae3c9546d77fe222c0b01cab7c29615eebd8a7c305bb14d3"
+  },
+  {
+   "version": 14,
+   "url": "https://github.com/Kultiginmmorpg/shaiya-otuken-dosyalar/releases/download/yamalar/yama_14.zip",
+   "size": 1858880,
+   "sha256": "48b269182aec59446c09b77741eec49f806225c414b6575700a1f42b2c21c6da"
+  },
+  {
+   "version": 15,
+   "url": "https://github.com/Kultiginmmorpg/shaiya-otuken-dosyalar/releases/download/yamalar/yama_15.zip",
+   "size": 298094,
+   "sha256": "d23278c634b43b1e34c319eabe82a81c4cfbd42d610deaa88529b78d59d51550"
+  },
+  {
+   "version": 16,
+   "url": "https://github.com/Kultiginmmorpg/shaiya-otuken-dosyalar/releases/download/yamalar/yama_16.zip",
+   "size": 318302,
+   "sha256": "ddf88e34d321630f2fc85c4aefe09f2e6d5f45390a859e8632a61ef871f36f3b"
+  },
+  {
+   "version": 17,
+   "url": "https://github.com/Kultiginmmorpg/shaiya-otuken-dosyalar/releases/download/yamalar/yama_17.zip",
+   "size": 2432572,
+   "sha256": "8938c59fab80b5a6a2d8c935878641faee6912709994e3c220ddac1910bcd27c"
+  },
+  {
+   "version": 18,
+   "url": "https://github.com/Kultiginmmorpg/shaiya-otuken-dosyalar/releases/download/yamalar/yama_18.zip",
+   "size": 2432550,
+   "sha256": "e62c50a84fe6d7039d789d2e3bc2861f2b821d85febefa5c1ef2f0dd5680f90c"
+  },
+  {
+   "version": 19,
+   "url": "https://github.com/Kultiginmmorpg/shaiya-otuken-dosyalar/releases/download/yamalar/yama_19.zip",
+   "size": 3572034,
+   "sha256": "1a1445bb3c479f8f25d74ece2c92a8da5805e6e1f4c52bfdad7fdc9129464fd5"
+  },
+  {
+   "version": 20,
+   "url": "https://github.com/Kultiginmmorpg/shaiya-otuken-dosyalar/releases/download/yamalar/yama_20.zip",
+   "size": 3603111,
+   "sha256": "0cf2da36d5ed887d0da4512d2db466ce577f3095fa2a05c21ff638ce0ca59b29"
+  },
+  {
+   "version": 21,
+   "url": "https://github.com/Kultiginmmorpg/shaiya-otuken-dosyalar/releases/download/yamalar/yama_21.zip",
+   "size": 5581370,
+   "sha256": "2472dd4fe72358ad6551ec8bb43c8b7fb25b5770a989234a8fdde50c163be9a0"
+  },
+  {
+   "version": 22,
+   "url": "https://raw.githubusercontent.com/Kultiginmmorpg/shaiya-otuken-dosyalar/main/yamalar/yama_22.zip",
+   "size": 2447576,
+   "sha256": "eb8e890f6bf5b2b3c5ab7847a21e49e8b6eab49a2f4607e43a8488ce5639e8c5"
+  },
+  {
+   "version": 23,
+   "url": "https://github.com/Kultiginmmorpg/shaiya-otuken-dosyalar/releases/download/yamalar/yama_23.zip",
+   "size": 6261107,
+   "sha256": "dd766069cb07ba909effb03c61c3ca24a24097e45e095c538ce8582e5833c0c5"
+  },
+  {
+   "version": 24,
+   "url": "https://github.com/Kultiginmmorpg/shaiya-otuken-dosyalar/releases/download/yamalar/yama_24.zip",
+   "size": 19794760,
+   "sha256": "e0e69b3f79cfd4b7eb4c7fd29fcf60761451be884480e332fc50b34cac46a7db"
+  },
+  {
+   "version": 25,
+   "url": "https://github.com/Kultiginmmorpg/shaiya-otuken-dosyalar/releases/download/yamalar/yama_25.zip",
+   "size": 4098163,
+   "sha256": "9ff4d313abab97254c658389814771651fb351ad9dcec6991076ce628d730ec0"
+  },
+  {
+   "version": 26,
+   "url": "https://github.com/Kultiginmmorpg/shaiya-otuken-dosyalar/releases/download/yamalar/yama_26.zip",
+   "size": 441770,
+   "sha256": "6b37ad9515902cb1ef84d3fbc21b827f43683569079cb179dc6ee86bed92ac16"
+  },
+  {
+   "version": 27,
+   "url": "https://github.com/Kultiginmmorpg/shaiya-otuken-dosyalar/releases/download/yamalar/yama_27.zip",
+   "size": 411690,
+   "sha256": "a5942f4d31dec0388bae8edb83df0adfdaac8e14599d048c9f2abc8eef9413b1"
+  }
+ ],
+ "news_en": "# Welcome to Shaiya Ötüken!\n~ Episode 6 · Max level 60\n\n- Fair administration: everyone plays on equal terms, rules apply to all.\n- Level 15, 30 and 60 PvP: fight rivals at your own level.\n- Easy farming system: get rewarded quickly for your effort.\n- Boss spawn and death notices, Dios second phase and more.\n\nSee you in game, have fun!\n~ [ADM]Kultigin"
 }
