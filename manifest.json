@@ -1,5 +1,5 @@
 {
- "version": 33,
+ "version": 34,
  "news": "# Shaiya Ötüken'e hoş geldin!\n~ Episode 6 · Maksimum seviye 60\n\n- Adil yönetim: herkes eşit şartlarda oynar, kurallar herkese aynı uygulanır.\n- 15, 30 ve 60 seviye PvP: her seviyede kendi rakibinle savaş.\n- Kolay farm sistemi: harcadığın emeğin karşılığını hızla al.\n- Boss doğuş ve ölüm duyuruları, Dios'un ikinci aşaması ve daha fazlası.\n\nGörüşmek üzere, iyi oyunlar!\n~ [ADM]Kultigin",
  "site": "https://shaiyaotuken.org",
  "patches": [
@@ -194,7 +194,14 @@
    "url": "https://github.com/Kultiginmmorpg/shaiya-otuken-dosyalar/releases/download/yamalar/yama_33.zip",
    "size": 5654125,
    "sha256": "f90ee066eebd499432edbe114e8a4663f4c8ef4e76943f043e9be744703ff633"
+  },
+  {
+   "version": 34,
+   "url": "https://github.com/Kultiginmmorpg/shaiya-otuken-dosyalar/releases/download/yamalar/yama_34.zip",
+   "size": 2432459,
+   "sha256": "d1a2f3a9ff393840433f9e3c164a087c82087353b183ae4436ff4f66e45a00be"
   }
  ],
- "news_en": "# Welcome to Shaiya Ötüken!\n~ Episode 6 · Max level 60\n\n- Fair administration: everyone plays on equal terms, rules apply to all.\n- Level 15, 30 and 60 PvP: fight rivals at your own level.\n- Easy farming system: get rewarded quickly for your effort.\n- Boss spawn and death notices, Dios second phase and more.\n\nSee you in game, have fun!\n~ [ADM]Kultigin"
+ "news_en": "# Welcome to Shaiya Ötüken!\n~ Episode 6 · Max level 60\n\n- Fair administration: everyone plays on equal terms, rules apply to all.\n- Level 15, 30 and 60 PvP: fight rivals at your own level.\n- Easy farming system: get rewarded quickly for your effort.\n- Boss spawn and death notices, Dios second phase and more.\n\nSee you in game, have fun!\n~ [ADM]Kultigin",
+ "game_notice": "              {c3}Shaiya Ötüken'e Hoş Geldiniz!{/c}\r\n        {c2}Maksimum seviye 60 - EP4.5 dengesi{/c}\r\n\r\n{c5}Oyun Hakkında{/c}\r\n* PvP bölgeleri: 15, 30 ve 60 seviye.\r\n* Başlangıç ekipmanları NPC'lerde ücretsizdir.\r\n* İlahi setler ve en iyi eşyalar sadece bosslardan düşer.\r\n* Basma en fazla +15'tir, başarısız basmada eşya kırılmaz.\r\n* Oyunda kaldığın her saat 1 Şans Çantası kazanırsın.\r\n* 255 PvP öldürme görevini teslim et, 10 AP kazan.\r\n\r\n{c5}Adil Yönetim{/c}\r\n* GM'ler kimseye eşya veya para vermez, ticaret yapmaz.\r\n* Silah, zırh ve boss eşyaları satılmaz, oyunda kazanılır.\r\n* Hile, bot ve hata istismarı kalıcı yasak sebebidir.\r\n* Şikayet ve önerilerinizi sosyal medya sayfalarımızdan iletin.\r\n\r\n{c5}Bizi Takip Edin{/c}\r\n* Instagram, YouTube ve Facebook'ta {c3}Shaiya Ötüken{/c} sayfamızı\r\n  takip ederek duyuru ve etkinliklerden haberdar olun!\r\n\r\n         {c3}İyi oyunlar! - Shaiya Ötüken Ekibi{/c}\r\n"
 }
