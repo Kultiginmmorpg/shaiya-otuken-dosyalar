@@ -1,6 +1,6 @@
 {
- "version": 45,
- "news": "# Shaiya Ötüken'e hoş geldin!\n~ Episode 6 · Maksimum seviye 60\n\n- Adil yönetim: herkes eşit şartlarda oynar, kurallar herkese aynı uygulanır.\n- 15, 30 ve 60 seviye PvP: her seviyede kendi rakibinle savaş.\n- Kolay farm sistemi: harcadığın emeğin karşılığını hızla al.\n- Boss doğuş ve ölüm duyuruları, Dios'un ikinci aşaması ve daha fazlası.\n\nGörüşmek üzere, iyi oyunlar!\n~ [ADM]Kultigin",
+ "version": 46,
+ "news": "# Ötüken · Oyuna giriş\n~ Episode 6 · Seviye sınırı 60\n\n- PvP: Proelium, Cantabilian ve 60 seviye savaşları.\n- Natura Kapalıçarşı: kişisel pazar, açık artırma ve tüccarlar.\n\nGüncelleme tamamlandığında Oyna ile giriş yap.\n",
  "site": "https://shaiyaotuken.org",
  "patches": [
   {
@@ -266,8 +266,14 @@
    "url": "https://github.com/Kultiginmmorpg/shaiya-otuken-dosyalar/releases/download/yamalar/yama_45.zip",
    "size": 4763670,
    "sha256": "e6930059b0ce0fe9e767d4333011d86ff6b46d055544ee00b0f3e365dac8185e"
+  },
+  {
+   "version": 46,
+   "url": "https://github.com/Kultiginmmorpg/shaiya-otuken-dosyalar/releases/download/yamalar/yama_46.zip",
+   "size": 295682,
+   "sha256": "f53bf4ad5654d67a5ef0854a7ddaa13f9fc5cd046609608c3eabf0adc603038f"
   }
  ],
- "news_en": "# Welcome to Shaiya Ötüken!\n~ Episode 6 · Max level 60\n\n- Fair administration: everyone plays on equal terms, rules apply to all.\n- Level 15, 30 and 60 PvP: fight rivals at your own level.\n- Easy farming system: get rewarded quickly for your effort.\n- Boss spawn and death notices, Dios second phase and more.\n\nSee you in game, have fun!\n~ [ADM]Kultigin",
+ "news_en": "# Otuken · Enter the game\n~ Episode 6 · Level cap 60\n\n- PvP: Proelium, Cantabilian and level 60 battles.\n- Natura Bazaar: personal shops, auctions and merchants.\n\nChoose Play when the update is ready.\n",
  "game_notice": "              {c3}Shaiya Ötüken'e Hoş Geldiniz!{/c}\n        {c2}Maksimum seviye 60 - EP4.5 dengesi{/c}\n\n{c5}Oyun Hakkında{/c}\n* PvP bölgeleri: 15, 30 ve 60 seviye.\n* Başlangıç ekipmanları NPC'lerde ücretsizdir.\n* İlahi setler ve en iyi eşyalar sadece bosslardan düşer.\n* Basma en fazla +15'tir, başarısız basmada eşya kırılmaz.\n* Oyunda kaldığın her saat 1 Şans Çantası kazanırsın.\n* 255 PvP öldürme görevini teslim et, 10 AP kazan.\n\n{c5}Adil Yönetim{/c}\n* GM'ler kimseye eşya veya para vermez, ticaret yapmaz.\n* Silah, zırh ve boss eşyaları satılmaz, oyunda kazanılır.\n* Hile, bot ve hata istismarı kalıcı yasak sebebidir.\n* Şikayet ve önerilerinizi sosyal medya sayfalarımızdan iletin.\n\n{c5}Bizi Takip Edin{/c}\n* Instagram, YouTube ve Facebook'ta {c3}Shaiya Ötüken{/c} sayfamızı\n  takip ederek duyuru ve etkinliklerden haberdar olun!\n\n         {c3}İyi oyunlar! - Shaiya Ötüken Ekibi{/c}\n"
 }
