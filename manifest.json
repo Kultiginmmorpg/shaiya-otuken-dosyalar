@@ -1,5 +1,5 @@
 {
- "version": 47,
+ "version": 48,
  "news": "# Ötüken · Oyuna giriş\n~ Episode 6 · Seviye sınırı 60\n\n- PvP: Proelium, Cantabilian ve 60 seviye savaşları.\n- Natura Kapalıçarşı: kişisel pazar, açık artırma ve tüccarlar.\n\nGüncelleme tamamlandığında Oyna ile giriş yap.\n",
  "site": "https://shaiyaotuken.org",
  "patches": [
@@ -278,6 +278,12 @@
    "url": "https://github.com/Kultiginmmorpg/shaiya-otuken-dosyalar/releases/download/yamalar/yama_47.zip",
    "size": 3590103,
    "sha256": "cc2cc04f61655c6c58a190200ac2fb8a83089402896d68ec91275376cdfc0b7c"
+  },
+  {
+   "version": 48,
+   "url": "https://github.com/Kultiginmmorpg/shaiya-otuken-dosyalar/releases/download/yamalar/yama_48.zip",
+   "size": 7930266,
+   "sha256": "0d1c9828984648343dfd22df279e3edbc5ec1756f17bc71a94a2810a5266949e"
   }
  ],
  "news_en": "# Otuken · Enter the game\n~ Episode 6 · Level cap 60\n\n- PvP: Proelium, Cantabilian and level 60 battles.\n- Natura Bazaar: personal shops, auctions and merchants.\n\nChoose Play when the update is ready.\n",
