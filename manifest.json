@@ -1,5 +1,5 @@
 {
- "version": 55,
+ "version": 56,
  "news": "# Ötüken'e hoş geldin, savaşçı!\n~ Dünyaya açık, global sunucu\n\n- Global: tek dünya, 4 dilde oyun\n- 15-60 PvP: savaşa erkenden katıl\n- Sesli sohbet aktif: konuş, birlikte savaş\n- Adil yönetim: herkese aynı kurallar\n- Yetenekler, bosslar, tüccarlar yenilendi\n- Telefonda kopmalara karşı büyük bakım\n- Yeni görünüm: ışık, gece, hava, parıltı\n\nKılıcını kuşan, Ötüken seni bekliyor!\n",
  "site": "https://shaiyaotuken.org",
  "patches": [
@@ -326,6 +326,12 @@
    "url": "https://github.com/Kultiginmmorpg/shaiya-otuken-dosyalar/releases/download/yamalar/yama_55.zip",
    "size": 15667922,
    "sha256": "599ad4af9631b7954691d7a8aae7438f703512a3a402dbf86aa6d8fd23dfddf2"
+  },
+  {
+   "version": 56,
+   "url": "https://github.com/Kultiginmmorpg/shaiya-otuken-dosyalar/releases/download/yamalar/yama_56.zip",
+   "size": 22946978,
+   "sha256": "ad4906da3332c88bc6a246a47cc275e76e26ef9c74ebada9016d9c34f4674524"
   }
  ],
  "news_en": "# Welcome to Ötüken, warrior!\n~ A global server, open to the world\n\n- Global: one world, 4 languages\n- 15-60 PvP: join the war early\n- Voice chat is live: talk, fight together\n- Fair staff: the same rules for everyone\n- Skills, bosses and merchants renewed\n- Major work on phone disconnects\n- New look: light, night, weather, glow\n\nGrab your sword, Ötüken awaits!\n",
